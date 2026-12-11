@@ -74,6 +74,17 @@
           "titol": "Les empreses dels mercats competitius",
           "descripcio": "Competència perfecta, ingressos, maximització dels beneficis, tancament i sortida del mercat, oferta a curt i llarg termini i equilibri competitiu.",
           "fitxer": "apunts/economia/tema-5-empreses-mercats-competitius-revisat.pdf"
+        },
+        {
+          "id": "tema-6-monopoli-mercats-no-competitius",
+          "ordre": 6,
+          "visible": true,
+          "disponible": true,
+          "codi": "Tema 6",
+          "titol": "Monopoli i altres mercats no competitius",
+          "descripcio": "Poder de mercat i barreres d’entrada, demanda i ingrés marginal, equilibri del monopoli, beneficis i eficiència econòmica.",
+          "fitxer": "apunts/economia/tema-6-monopoli-mercats-no-competitius.pdf",
+          "obertura": "2026-12-11T16:00:00+01:00"
         }
       ]
     },
