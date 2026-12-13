@@ -84,7 +84,15 @@
           "titol": "Monopoli i altres mercats no competitius",
           "descripcio": "Poder de mercat i barreres d’entrada, demanda i ingrés marginal, equilibri del monopoli, beneficis i eficiència econòmica.",
           "fitxer": "apunts/economia/tema-6-monopoli-mercats-no-competitius.pdf",
-          "obertura": "2026-12-11T16:00:00+01:00"
+          "obertura": "2026-12-11T16:00:00+01:00",
+          "recursos": [
+            {
+              "titol": "Exercici monopoli",
+              "fitxer": "apunts/economia/exercici-monopoli-tema-6.pdf",
+              "visible": true,
+              "disponible": true
+            }
+          ]
         }
       ]
     },

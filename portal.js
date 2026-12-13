@@ -965,7 +965,7 @@
     })
     .catch(() => render());
 
-  loadJsonConfig('apunts.json?v=21', 'apunts')
+  loadJsonConfig('apunts.json?v=22', 'apunts')
     .then(() => {
       render();
       // Refresh open pages once when the scheduled statistics notes become available.
