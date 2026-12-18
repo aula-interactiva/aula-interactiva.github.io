@@ -958,7 +958,7 @@
     render();
   });
 
-  loadJsonConfig('practiques.json?v=66', 'practiques', {syncServerClock: true})
+  loadJsonConfig('practiques.json?v=72', 'practiques', {syncServerClock: true})
     .then(() => {
       render();
       refreshSubmissionStates();
